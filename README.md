@@ -462,3 +462,9 @@ If you find this project useful:
 **Built with ❤️ by the CityFlow Team at NYU Tandon**
 
 **Spring 2026 | CS6103 - Introduction to Java**
+
+---
+
+## Portfolio
+
+Explore related AI engineering, data, and analytics work in [Perumal Marimuthu's portfolio](https://perumal100.github.io/Portfolio/).
